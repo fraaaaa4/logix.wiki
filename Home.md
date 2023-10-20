@@ -14,6 +14,7 @@ No version is specified for this phase as of now, nor it will start recently.
 - Command Palette, Tasks Pane, Clipboard Pane, Object Browsing
 - Custom toolbar, menu and hotkeys editing
 - Autoindent, tooltips and hints for Prolog and others
+- Aurora SVG Editor (standalone app)
 
 ## Infdev
 This section is for the stuff that's way out in the future, even more so than indev.
