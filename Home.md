@@ -6,6 +6,7 @@ Welcome to the logix wiki!
 - Theme modes: **System** (Rectify11-compliant), **Light/Dark/Solarized Dark/Solarized Light** (sadly all forced and custom...)
 - Selection of words, functions, rows, columns, syntaxes from Edit menu
 - Recent files inside the file menu
+- Primitive Personalisation features: Aurora (done), Start Page (enable/disable components and at startup), Theming (base one), Accent Colour (again, base one)
 
 ## Indev
 No version is specified for this phase as of now, nor it will start recently.
@@ -15,6 +16,7 @@ No version is specified for this phase as of now, nor it will start recently.
 - Custom toolbar, menu and hotkeys editing
 - Autoindent, tooltips and hints for Prolog and others
 - Aurora SVG Editor (standalone app)
+- Move and edit widgets inside the Start Page, and add a background too + blur effect if possible
 
 ## Infdev
 This section is for the stuff that's way out in the future, even more so than indev.
