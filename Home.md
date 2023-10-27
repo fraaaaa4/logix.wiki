@@ -45,3 +45,4 @@ So far I haven’t had lots of success in having it running on different version
 - **Windows 7 SP1**: crashes on startup
 - **Windows 10/11 with VS2005 installed**: works flawlessly
 - **Windows 10/11 with .NET Framework 3.5/4**: works flawlessly
+- **Wine**: not tested yet
