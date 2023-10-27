@@ -31,3 +31,17 @@ I'll be recently introducing custom themes in Logix, and there will be three var
 
 ## Accent colouring
 I'll try to implement accent colouring by calling the modern Windows APIs, but I suggest to just install AccentColorizer and use as is. Logix now uses the Highlight and HighlightMenu colors, and not only it makes the app much more flexible (since, in this way, it automatically fully works on any version of Windows on which this can run), it also takes zero lines of code to do. 
+
+# Compatibility
+So far I haven’t had lots of success in having it running on different versions of Windows. So far, it seems it’s a problem linked to .NET Framework.
+
+## Compatibility tests as of now:
+- **Windows 2000**: crashes on startup
+- **Windows XP with OneCoreAPI**: crashes on startup
+- **Windows XP SP3 with VS2005 installed**: works flawlessly 
+![](https://user-images.githubusercontent.com/87281326/274299935-f2bf4b20-34d5-428d-87d0-5ed88c4649ca.png)
+
+- **Windows Vista SP2**: crashes on startup 
+- **Windows 7 SP1**: crashes on startup
+- **Windows 10/11 with VS2005 installed**: works flawlessly
+- **Windows 10/11 with .NET Framework 3.5/4**: works flawlessly
