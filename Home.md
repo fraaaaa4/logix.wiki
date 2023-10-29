@@ -40,6 +40,10 @@ I'll try to implement accent colouring by calling the modern Windows APIs, but I
 So far I haven’t had lots of success in having it running on different versions of Windows. So far, it seems it’s a problem linked to .NET Framework.
 
 ## Compatibility tests as of now:
+-**Windows 98/98 SE/ME**: works with .NET Framework 2.0 (note 1). The .NET Transitions library and Fluent toolbar isn't supported.
+![Windows 98-2023-10-29-02-04-44](https://github.com/fraaaaa4/logix/assets/87281326/f414094b-8166-49e7-a3e9-e9ffe188fdc2)
+
+
 - **Windows 2000**: works with .NET Framework 2.0 (note 1). The .NET Transitions library isn't supported.
 ![Windows 2000 Personal-2023-10-29-01-22-04](https://github.com/fraaaaa4/logix/assets/87281326/e90ce90f-4657-4360-850d-cc4516077f1b)
 
