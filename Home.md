@@ -24,6 +24,24 @@ This section is for the stuff that's way out in the future, even more so than in
 - Prolog C# implementation
 - Dynamic Intellisense menu which can automatically add and remove custom functions
 
+# Gramlex
+## What is Gramlex?
+Ever since the Testfire November 12th Version, I've decided to build a new app inside Logix called "Gramlex". Gramlex is a GUI front-end for JFlex and ByaccJ. In our uni lab, we have to use both tools, and is painfully tedious/slow to use them like this: you have to open the jar, then pick the file from a broken XP file picker, then click generate, then open a cmd inside the byaccj dir and generate it, then move the java files over to your project directory, open another cmd, compile them, and then run them.
+Gramlex streamlines all of this with a simple GUI: you put in your JFlex and ByaccJ path the first time you run Logix, you put in what lexer/parser file you want, what output directory you want, and click "Generate". Gramlex automatically calls JFlex, ByaccJ, deletes old files, moves the files, and compiles them for you too, **all with the press of a single button**. Under Output you can see what it does for errors and such, and- that's it.
+
+![immagine](https://github.com/fraaaaa4/logix/assets/87281326/6d4801e1-212c-4233-b7f2-d896c51ae0c7)
+
+## Plans for Gramlex
+Gramlex is currently on **Hyperdemo Edition**: this is the first demo version, which means that the basic and most important features already work (aka that if you need to use it, it works). The only thing that isn't implemented yet are the advanced JFlex and ByaccJ options.
+
+Gramlex will be offered in two editions:
+- **Logix Edition**: this will be the in-built version inside Logix, which sports these changes: Appearance/Startup settings will be inside the Logix settings (Gramlex can follow Logix's settings too), Gramlex will be able to automatically get the lexer/parser files directly from Logix if you have them opened, Gramlex integration can be disabled from Logix. There's an option to also just start Gramlex instead of starting Logix before.
+- **Standalone Edition**: this will be a separate exe file from Logix. It won't be able to automatically open files from Logix, nor have shared settings between Logix and Gramlex. It will still maintain all the Appearance and Startup settings from Logix, but directly built in into the Gramlex settings (although it won't feature the Aurora color variants).
+
+TLDR: the only difference between the two editions is that in the integrated version, common settings are in Logix, and certain functions are shared between them. The Standalone Edition, obviously, doesn't have these ones integrated with Logix but on their own.
+
+***Work on Standalone Edition will start after I finish Logix Edition***, since it should be pretty easy to import it (just import the cs and a few properties from Logix).
+
 # A note about theming
 I'll be recently introducing custom themes in Logix, and there will be three variants:
 - **System**: this version is better with custom themes. It fully uses all the system colours of Windows to automatically adapt to your current theme, and current accent colour. In this theme mode, the app is fully compatible with any theme on any version of Windows, AccentColorizer, MicaForEveryone and every other customization app. It uses the msstyle engine to render everything.
